@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Portfolio of Sahibzada M. Shahzaib — AI Engineer specializing in LLM Systems, RAG Architectures, Multi-Agent Workflows, Computer Vision, and Production MLOps."
+    />
+    <meta name="theme-color" content="#0b0f17" />
+    <title>Sahibzada M. Shahzaib | AI Engineer</title>
+
+    <!-- Google Fonts: Plus Jakarta Sans, Inter, JetBrains Mono -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="./src/styles/tokens.css" />
+    <link rel="stylesheet" href="./src/styles/base.css" />
+    <link rel="stylesheet" href="./src/styles/components.css" />
+    <link rel="stylesheet" href="./src/styles/sections.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+
+    <div id="app">
+      <div id="navbar-mount"></div>
+      <main id="main-content" tabindex="-1">
+        <div id="hero-mount"></div>
+        <div id="about-mount"></div>
+        <div id="skills-mount"></div>
+        <div id="projects-mount"></div>
+        <div id="experience-mount"></div>
+        <div id="services-mount"></div>
+        <div id="testimonials-mount"></div>
+        <div id="contact-mount"></div>
+      </main>
+      <div id="footer-mount"></div>
+    </div>
+
+    <!-- Reusable Modal & Toast Live Regions -->
+    <div id="modal-root" aria-live="polite"></div>
+    <div id="toast-root" class="toast-region" aria-live="polite" aria-atomic="true"></div>
+
+    <script type="module" src="./src/main.js"></script>
+  </body>
+</html>
